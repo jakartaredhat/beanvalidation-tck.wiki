@@ -8,7 +8,7 @@ Hibernate Valiator 7.0.0.Alpha6 https://weld.cdi-spec.org/download/
  Jakarta Dependency Injection 2.0
 - [*] TCK Version, digital SHA-256l fingerprint and download URL+
   https://download.eclipse.org/ee4j/bean-validation/3.0/beanvalidation-tck-dist-3.0.0.zip
-  bb0c85c6ab78786b023931cc407e00bbcd96fc26c0d8b56a00c28bc1665c7f01
+  c975fd229df0c40947a9f0a69b779ec92bebb3d21e05fdc65fccc1d11ef5525b
 - [*] Public URL of TCK Results Summary+
 https://github.com/jakartaredhat/beanvalidation-tck/wiki/Jakarta-Bean-Validation-3.0-TCK-Results
 - [*] Java runtime used to run the implementation+
