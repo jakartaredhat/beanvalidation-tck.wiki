@@ -3,7 +3,7 @@
 - [*] Organization Name ("Organization") and, if applicable, URL+
   Red Hat, Inc., http://redhat.com
 - [*] Product Name, Version and download URL (if applicable)+
-Hibernate Valiator 7.0.0.Alpha6 https://weld.cdi-spec.org/download/
+Hibernate Validator 7.0.0.Alpha6, http://hibernate.org/validator/releases/7.0/
 - [*] Specification Name, Version and download URL+
  Jakarta Dependency Injection 2.0
 - [*] TCK Version, digital SHA-256l fingerprint and download URL+
