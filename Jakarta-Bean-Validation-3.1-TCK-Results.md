@@ -1,4 +1,4 @@
-# Certification Request Info
+# Compatibility Certification Information
 Issue: (https://github.com/jakartaee/validation-spec/issues/281)
 
 - [x] Organization Name ("Organization") and, if applicable, URL:<br/>
@@ -26,3 +26,7 @@ Issue: (https://github.com/jakartaee/validation-spec/issues/281)
  Linux basic-2vd69 6.2.9-300.fc38.x86_64 SMP PREEMPT_DYNAMIC Thu Mar 30 22:32:58 UTC 2023 x86_64 GNU/Linux
 - [x] By checking this box I acknowledge that the Organization I represent accepts the terms of the [EFTL](https://www.eclipse.org/legal/tck.php).
 - [x] By checking this box I attest that all TCK requirements have been met, including any compatibility rules.
+
+# Hibernate Validator 8.0.1.Final + Java SE 21
+
+# Hibernate Validator 8.0.1.Final + Java SE 17
