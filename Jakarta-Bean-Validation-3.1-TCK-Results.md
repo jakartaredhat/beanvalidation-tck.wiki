@@ -28,5 +28,80 @@ Issue: (https://github.com/jakartaee/validation-spec/issues/281)
 - [x] By checking this box I attest that all TCK requirements have been met, including any compatibility rules.
 
 # Hibernate Validator 8.0.1.Final + Java SE 21
+```bash
++++ TCK Run:
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< jakarta.validation:tck-runner >--------------------
+[INFO] Building Example Jakarta Validation TCK Runner 3.1.0
+[INFO]   from pom-local.xml
+...
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running TestSuite
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Mar 29, 2024 7:57:56 PM org.hibernate.validator.internal.util.Version <clinit>
+INFO: HV000001: Hibernate Validator 8.0.1.Final
+...
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 981, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- surefire-report:3.2.5:report-only (generate-test-report) @ tck-runner ---
+[INFO] Rendering content with org.apache.maven.skins:maven-default-skin:jar:1.3 skin.
+[WARNING] Unable to locate Test Source XRef to link to - DISABLED
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  50.961 s
+[INFO] Finished at: 2024-03-29T19:58:26Z
+[INFO] ------------------------------------------------------------------------
+```
+[Full se-21-run.log](https://github.com/jakartaredhat/beanvalidation-tck/files/14808228/se-21-run.log)
+
 
 # Hibernate Validator 8.0.1.Final + Java SE 17
+
+```bash
++++ TCK Run:
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< jakarta.validation:tck-runner >--------------------
+[INFO] Building Example Jakarta Validation TCK Runner 3.1.0
+[INFO]   from pom-local.xml
+...
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running TestSuite
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Mar 29, 2024 8:01:26 PM org.hibernate.validator.internal.util.Version <clinit>
+INFO: HV000001: Hibernate Validator 8.0.1.Final
+Mar 29, 2024 8:01:34 PM 
+...
+[INFO] Tests run: 981, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 29.89 s -- in TestSuite
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 981, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- surefire-report:3.2.5:report-only (generate-test-report) @ tck-runner ---
+[INFO] Rendering content with org.apache.maven.skins:maven-default-skin:jar:1.3 skin.
+[WARNING] Unable to locate Test Source XRef to link to - DISABLED
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  51.638 s
+[INFO] Finished at: 2024-03-29T20:01:54Z
+[INFO] ------------------------------------------------------------------------
+```
+[Full se-17-run.log](https://github.com/jakartaredhat/beanvalidation-tck/files/14808250/se-17-run.log)
+
